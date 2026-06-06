@@ -1,0 +1,11 @@
+// Minimal Prisma schema for the LTI skeleton.
+// No domain models yet: the goal is only that the client connects to Postgres.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
